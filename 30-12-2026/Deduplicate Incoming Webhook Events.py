@@ -4,25 +4,12 @@
 events = [("charge", "TXN1"), ("refund", "TXN2"), ("charge", "TXN1"), ("charge", "TXN3")]
 
 unique_events = []
-duplicated_event = set()
 
 for event in events :
-    if event not in duplicated_event:
+    if event not in unique_events:
         unique_events.append(event)
-        duplicated_event.add(event)
 print(unique_events)
 
 
 
 
-events = [("charge", "TXN1"), ("refund", "TXN2"), ("charge", "TXN1"), ("charge", "TXN3")]
-
-unique_events = []
-seen = set()
-
-for event in events:
-    if event not in seen:
-        unique_events.append(event)
-        seen.add(event)
-
-print(unique_events)
